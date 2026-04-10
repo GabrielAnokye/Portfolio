@@ -1,0 +1,206 @@
+{
+  "identity": {
+    "name": "Gabriel Yeboah Anokye",
+    "title": "Software & AI Engineer",
+    "location": "Nashville, TN",
+    "email": "gabrielyeboahanokye532@gmail.com",
+    "phone": "(615) 473-1281",
+    "links": {
+      "github": "github.com/gabrielanokye",
+      "linkedin": "linkedin.com/in/gabrielanokye"
+    },
+    "education": {
+      "school": "Fisk University",
+      "degree": "B.S. Computer Science, Honors",
+      "graduation": "May 2027",
+      "gpa": "3.90",
+      "credits": 88,
+      "semesterGpas": [
+        { "term": "Fall 2023", "gpa": "3.94" },
+        { "term": "Spring 2024", "gpa": "3.75" },
+        { "term": "Fall 2024", "gpa": "3.98" },
+        { "term": "Spring 2025", "gpa": "4.00" },
+        { "term": "Fall 2025", "gpa": "3.81" }
+      ],
+      "currentCourses": ["Programming Languages", "Database Management", "Senior Seminar I"],
+      "honors": [
+        "Erastus Milo Cravath Presidential Scholar",
+        "W.E.B. Du Bois Honors Scholar",
+        "TreeHacks 2025 Winner"
+      ]
+    }
+  },
+  "skills": {
+    "backend": ["Python", "Flask", "FastAPI", "Node.js", "PostgreSQL", "GraphQL"],
+    "frontend": ["React", "Next.js", "TypeScript", "Tailwind", "Three.js", "HTML/CSS"],
+    "aiml": ["PyTorch", "TensorFlow", "OpenCV", "MediaPipe", "LangChain", "Gemini", "Cohere", "NLP"],
+    "tools": ["Docker", "AWS", "Git", "Firebase", "Supabase", "Cloudflare Workers", "Sentry", "Jira"],
+    "languages": ["Python", "Java", "JavaScript", "TypeScript", "C/C++", "PHP", "Swift"]
+  },
+  "learning": {
+    "label": "Current Focus",
+    "color": "#ffaa55",
+    "position": [0, 5, -2],
+    "items": [
+      "Rust Systems",
+      "LLM Fine-tuning",
+      "WebGPU",
+      "Distributed Systems",
+      "CUDA Programming"
+    ]
+  },
+  "clusters": [
+    {
+      "id": "agentic",
+      "label": "Agentic Systems",
+      "tagline": "Real-time multimodal AI that lives in the browser.",
+      "color": "#4aa8ff",
+      "position": [-7.5, 1, 0],
+      "central": { "label": "Guru", "size": 1.15 },
+      "satellites": [
+        { "label": "Adaptive Learning", "offset": [2.1, 1.0, 0.5] },
+        { "label": "Gemini Multimodal", "offset": [-1.7, 1.5, -0.6] },
+        { "label": "Sync Replay Engine", "offset": [1.3, -1.5, 1.0] },
+        { "label": "WebContainers", "offset": [-1.9, -0.9, 0.8] }
+      ],
+      "orbitSkills": ["Next.js", "LiveKit", "Python", "PostgreSQL", "Gemini API", "WebSocket"],
+      "keywords": [
+        "guru", "agent", "agents", "livekit", "gemini", "voice", "tutor",
+        "webcontainers", "browser", "multimodal", "ai", "orchestrator",
+        "replay", "sync", "spaced repetition", "adaptive", "next.js"
+      ],
+      "projects": [
+        {
+          "name": "Guru — AI-First Educational OS",
+          "summary": "A proactive multimodal AI tutor embedded directly in the browser, fusing voice, vision, and an in-browser Node.js runtime so learners can execute full-stack code without any cold-start or backend sandbox.",
+          "stack": ["Next.js", "Python", "WebContainers", "LiveKit", "Gemini", "PostgreSQL"],
+          "date": "Aug 2025 — Present",
+          "repo": "https://github.com/gabrielanokye",
+          "demo": null,
+          "bullets": [
+            "Architected a multimodal AI tutor with sub-500ms voice latency and real-time visual context awareness.",
+            "Engineered a secure in-browser Node.js runtime via WebContainers — zero backend sandboxing, zero cold start.",
+            "Built the Sync engine: records code, video, and audio so learners can pause, edit, and see live changes during replay.",
+            "Designed an adaptive learning engine with real-time struggle detection and spaced-repetition (PostgreSQL)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "Product Engineering",
+      "tagline": "Shipping consumer surfaces at Meta scale.",
+      "color": "#b066ff",
+      "position": [7.5, 1, -1],
+      "central": { "label": "Meta", "size": 1.1 },
+      "satellites": [
+        { "label": "Your Time on FB", "offset": [2.0, 1.0, 0.4] },
+        { "label": "Cross-Platform UI", "offset": [-1.6, 1.3, -0.5] },
+        { "label": "Business Suite", "offset": [1.3, -1.4, 0.8] },
+        { "label": "GraphQL Realtime", "offset": [-1.8, -0.9, 1.0] }
+      ],
+      "orbitSkills": ["React", "GraphQL", "iOS", "Android", "A/B Testing", "Relay"],
+      "keywords": [
+        "meta", "facebook", "business suite", "calendar", "ios", "android",
+        "react", "graphql", "ab", "a/b", "testing", "dashboard", "ui",
+        "wellness", "sleep mode", "your time", "product", "intern"
+      ],
+      "projects": [
+        {
+          "name": "Meta — Your Time on Facebook",
+          "summary": "Rebuilt Facebook's digital wellness surface to give millions of users transparent control over their time, across iOS, Android, and bandwidth-constrained cloud clients.",
+          "stack": ["iOS", "Android", "React", "Cloud", "GraphQL"],
+          "date": "May 2025 — Aug 2025 · New York, NY",
+          "repo": null,
+          "demo": "https://facebook.com/your_time",
+          "bullets": [
+            "Modernized Your Time on Facebook across iOS, Android, and low-bandwidth cloud clients for millions of users.",
+            "Delivered a cross-platform UI with accessibility, interactive analytics, and dark mode.",
+            "Shipped digital wellness tools (Sleep Mode, Usage Limits) to lift engagement quality.",
+            "Built monitoring dashboards, structured logging, and automated test pipelines for safe rollout."
+          ]
+        },
+        {
+          "name": "Meta — Business Suite Calendar",
+          "summary": "Integrated A/B testing into the publishing workflow so creators like HBO and NBA could forecast post performance before going live, cutting dashboard load times by 25%.",
+          "stack": ["React", "GraphQL", "A/B Testing"],
+          "date": "May 2024 — Aug 2024 · Menlo Park, CA",
+          "repo": null,
+          "demo": "https://business.facebook.com",
+          "bullets": [
+            "Integrated A/B testing into the Business Suite calendar so HBO, NBA & creators preview post performance pre-publish.",
+            "Built React planner & scheduling entry points — streamlined publishing workflow by 20%.",
+            "Real-time GraphQL sync + redesigned A/B results dashboard, reducing load time 25%.",
+            "Modernized legacy UIs with backend & design partners — +15% feature engagement on web and mobile."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vision",
+      "label": "Applied ML & Vision",
+      "tagline": "Computer vision in service of accessibility.",
+      "color": "#5cf2a3",
+      "position": [-5, -4.5, 1],
+      "central": { "label": "Blink AI", "size": 1.05 },
+      "satellites": [
+        { "label": "OpenCV Pipelines", "offset": [1.7, 0.9, 0.5] },
+        { "label": "MediaPipe Eye Tracking", "offset": [-1.5, 1.1, -0.4] },
+        { "label": "Morse Decoder", "offset": [1.3, -1.2, 0.8] },
+        { "label": "C++ / Algorithms", "offset": [-1.7, -0.8, 1.0] }
+      ],
+      "orbitSkills": ["Flask", "OpenCV", "MediaPipe", "Cohere", "TensorFlow", "NumPy"],
+      "keywords": [
+        "blink", "blink ai", "opencv", "mediapipe", "cohere", "accessibility",
+        "vision", "computer vision", "ml", "machine learning", "morse",
+        "c++", "cpp", "algorithms", "nlp", "flask", "python"
+      ],
+      "projects": [
+        {
+          "name": "Blink AI — Accessibility Assistant",
+          "summary": "Gives people with severe mobility impairments (Parkinson's, ALS, spinal cord injuries) a hands-free communication channel by decoding intentional eye-blink Morse into empathetic LLM-generated speech.",
+          "stack": ["React", "Flask", "OpenCV", "MediaPipe", "Cohere", "Python"],
+          "date": "October 2025",
+          "repo": "https://github.com/gabrielanokye",
+          "demo": null,
+          "bullets": [
+            "Hands-free communication for people with Parkinson's, ALS, and spinal cord injuries via intentional eye blinks.",
+            "Real-time CV pipeline distinguishes voluntary blinks from natural ones and converts sequences into text.",
+            "React UI with live video feedback, Morse reference panel, and auto-send to minimize cognitive load.",
+            "Cohere LLM interprets fragmented input into concise, empathetic responses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opensource",
+      "type": "github",
+      "label": "Open Source",
+      "tagline": "Code shipped in the open — live contribution heatmap.",
+      "color": "#ff7a59",
+      "position": [5, -4.5, 0.5],
+      "central": { "label": "GitHub", "size": 0.8 },
+      "satellites": [],
+      "orbitSkills": ["TypeScript", "Python", "C++", "Git", "CI/CD"],
+      "keywords": [
+        "github", "open source", "opensource", "contributions", "commits",
+        "repos", "code", "activity", "heatmap"
+      ],
+      "projects": [
+        {
+          "name": "github.com/gabrielanokye",
+          "summary": "Open source footprint spanning AI agents, accessibility tooling, and developer experience.",
+          "stack": ["TypeScript", "Python", "C++", "Open Source"],
+          "date": "2023 — present",
+          "repo": "https://github.com/gabrielanokye",
+          "demo": null,
+          "bullets": [
+            "Active contributor across AI, accessibility, and developer tooling repos.",
+            "Public projects include Guru, Blink AI, and TreeHacks 2025 winner submission.",
+            "Visualized above as a live 3D contribution heatmap — each pulse is a commit cluster."
+          ]
+        }
+      ]
+    }
+  ]
+}

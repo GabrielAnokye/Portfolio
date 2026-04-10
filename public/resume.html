@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- Blank title prevents browser from printing page title in header -->
+<title> </title>
+<style>
+  @page { size: letter; margin: 0.5in 0.6in; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Times New Roman", Times, Georgia, serif;
+    color: #000;
+    max-width: 720px;
+    margin: 20px auto;
+    padding: 0 16px;
+    line-height: 1.3;
+    font-size: 11px;
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+    font-variant: small-caps;
+    margin-bottom: 2px;
+  }
+  .contact {
+    font-size: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #000;
+  }
+  .contact a { color: #000; text-decoration: none; }
+  .contact .sep { margin: 0 4px; }
+  h2 {
+    font-size: 11px;
+    font-weight: 700;
+    border-bottom: 1px solid #000;
+    padding-bottom: 1px;
+    margin: 8px 0 4px;
+  }
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 2px;
+  }
+  .role { font-weight: 700; }
+  .loc { font-style: italic; }
+  .when { font-style: italic; text-align: right; white-space: nowrap; }
+  .sub { font-style: italic; font-size: 10.5px; }
+  ul { margin: 2px 0 6px 14px; padding: 0; }
+  li { margin-bottom: 1px; }
+  .skills-row { margin-top: 1px; }
+
+  /* Toolbar — hidden when printing */
+  .toolbar {
+    position: fixed; top: 10px; right: 10px;
+    display: flex; gap: 8px; z-index: 10;
+  }
+  .toolbar button, .toolbar a {
+    background: #111; color: #fff; font-family: -apple-system, sans-serif;
+    font-size: 11px; padding: 6px 14px; border-radius: 999px;
+    cursor: pointer; border: none; text-decoration: none;
+  }
+  .toolbar button:hover, .toolbar a:hover { background: #444; }
+  .print-note {
+    position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%);
+    font-family: -apple-system, sans-serif; font-size: 10px; color: #888;
+    background: #f5f5f5; padding: 4px 14px; border-radius: 6px;
+  }
+
+  @media print {
+    .toolbar, .print-note { display: none !important; }
+    body { margin: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <a href="/">← Portfolio</a>
+  <button onclick="window.print()">⌘P · Save as PDF</button>
+</div>
+<div class="print-note">Tip: In the print dialog, uncheck "Headers and footers" to remove the URL and date</div>
+
+<h1>Gabriel Yeboah Anokye</h1>
+<div class="contact">
+  1000 17th Ave North, Nashville, Tennessee<br/>
+  (615)-473-1281<span class="sep">·</span>gabrielyeboahanokye532@gmail.com<span class="sep">·</span><a href="https://linkedin.com/in/gabrielanokye">linkedin.com/in/gabrielanokye</a><span class="sep">·</span><a href="https://github.com/gabrielanokye">github.com/gabrielanokye</a>
+</div>
+
+<h2>Education</h2>
+<div class="row">
+  <div><span class="role">Fisk University</span></div>
+  <div class="when">Expected Graduation Date: May 2027</div>
+</div>
+<div class="row">
+  <div class="sub">Bachelor of Science in Computer Science with Honors</div>
+  <div class="when">GPA: 3.90</div>
+</div>
+<ul>
+  <li><strong>Honors and Awards:</strong> Erastus Milo Cravath Presidential Scholarship, W.E.B. Du Bois Honors Scholar, TreeHacks: Winner (2025) Participant (2026)</li>
+  <li><strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Machine Learning, Computer Organization &amp; Architecture, Natural Language Processing, Operating System, Theory of Computation, Database Management, Programming Languages, Discrete Maths, Linear Algebra, Calculus I &amp; II</li>
+</ul>
+
+<h2>Technical Skills</h2>
+<div class="skills-row"><strong>Programming Languages:</strong> Python, Java, JavaScript, TypeScript, C/C++, PHP, Swift, HTML/CSS</div>
+<div class="skills-row"><strong>Technologies/Frameworks:</strong> React, Next.js, LiveKit, GraphQL, UNIX/LINUX, Flask, Tailwind CSS, Git, OpenCV</div>
+<div class="skills-row"><strong>Cloud &amp; Tools:</strong> Firebase, Supabase, Docker, Jira, Appwrite, AWS, WebContainers, Sentry, Cloud Storage</div>
+
+<h2>Experience</h2>
+<div class="row">
+  <div><span class="role">Meta</span></div>
+  <div class="when">May 2025 – August 2025</div>
+</div>
+<div class="row">
+  <div class="sub">Software Engineering Intern</div>
+  <div class="loc">New York, NY</div>
+</div>
+<ul>
+  <li>Modernized <strong>Your Time on Facebook</strong> across iOS, Android, and cloud-based low-bandwidth clients, improving responsiveness and performance for millions of users.</li>
+  <li>Designed and delivered a <strong>cross-platform UI</strong> with accessibility enhancements, interactive analytics, and dark mode.</li>
+  <li>Implemented <strong>behavioral tracking and digital wellness tools</strong> (Sleep Mode, Usage Limits) to improve user engagement quality.</li>
+  <li>Built monitoring dashboards, structured logging, and automated testing pipelines to ensure <strong>reliable, maintainable code</strong> and smooth internal rollout.</li>
+</ul>
+
+<div class="row">
+  <div><span class="role">Meta</span></div>
+  <div class="when">May 2024 – August 2024</div>
+</div>
+<div class="row">
+  <div class="sub">Software Engineering Intern</div>
+  <div class="loc">Menlo Park, CA</div>
+</div>
+<ul>
+  <li>Integrated <strong>A/B testing into Meta Business Suite's calendar</strong>, allowing creators like HBO and NBA to preview post performance before publishing.</li>
+  <li>Developed <strong>React-based planner and scheduling entry points</strong>, streamlining publishing workflow by 20%.</li>
+  <li>Built real-time data synchronization via GraphQL and redesigned the <strong>A/B results dashboard</strong>, reducing load time by 25%.</li>
+  <li>Collaborated with backend and design teams to modernize legacy UIs, increasing feature engagement by 15% across web and mobile.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row">
+  <div><span class="role">Guru</span> – AI-First Educational OS <span class="sub">(Next.js, Python, WebContainers, LiveKit, Gemini)</span></div>
+  <div class="when">August 2025 – Present</div>
+</div>
+<ul>
+  <li>Architected a <strong>multimodal AI tutor</strong> that embeds a proactive agent directly into the browser, utilizing LiveKit and Gemini to achieve sub-500ms voice latency and real-time visual context awareness.</li>
+  <li>Engineered a secure, in-browser Node.js runtime using <strong>WebContainers</strong>, enabling users to execute full-stack code locally with zero backend sandboxing or cold-start latency.</li>
+  <li>Developed <strong>"Sync" event-recording system</strong> that captures code, video, and audio events so learners can pause playback, edit the code, and see live changes during replay.</li>
+  <li>Implemented an adaptive learning engine with <strong>real-time struggle detection</strong> and spaced-repetition algorithms (PostgreSQL) to trigger personalized AI interventions before runtime errors occur.</li>
+</ul>
+
+<div class="row">
+  <div><span class="role">Blink AI</span> – Accessibility Assistant <span class="sub">(React, Flask, OpenCV, MediaPipe, Cohere API)</span></div>
+  <div class="when">October 2025</div>
+</div>
+<ul>
+  <li>Built an <strong>AI-driven system</strong> to enable people with severe mobility impairments (e.g., Parkinson's disease, ALS, spinal cord injuries) to communicate hands-free using intentional eye blinks.</li>
+  <li>Engineered a <strong>real-time computer vision pipeline</strong> that reliably distinguishes voluntary blinks from natural blinking and converts blink sequences into accurate text input.</li>
+  <li>Designed a <strong>React interface</strong> with live video feedback, a visible Morse reference panel, and automatic message sending to minimize physical effort and cognitive load for users.</li>
+  <li>Integrated <strong>Cohere's language model</strong> to interpret incomplete or fragmented inputs and produce concise, empathetic responses, delivering a practical, usable communication channel for people with limited motor control.</li>
+</ul>
+
+</body>
+</html>
